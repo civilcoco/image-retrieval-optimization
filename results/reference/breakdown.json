@@ -1,0 +1,146 @@
+[
+  {
+    "n": 10000,
+    "method": "direct",
+    "repeat": 0,
+    "distance_s": 0.3912497999999687,
+    "topk_s": 0.004893600000286824,
+    "scope": "single worker; all queries in one batch; separate diagnostic"
+  },
+  {
+    "n": 10000,
+    "method": "direct",
+    "repeat": 1,
+    "distance_s": 0.3998012000001836,
+    "topk_s": 0.0031561000005240203,
+    "scope": "single worker; all queries in one batch; separate diagnostic"
+  },
+  {
+    "n": 10000,
+    "method": "direct",
+    "repeat": 2,
+    "distance_s": 0.4140657000007195,
+    "topk_s": 0.003721499999301159,
+    "scope": "single worker; all queries in one batch; separate diagnostic"
+  },
+  {
+    "n": 10000,
+    "method": "gram",
+    "repeat": 0,
+    "distance_s": 0.03525720000016008,
+    "topk_s": 0.003146000000015192,
+    "scope": "single worker; all queries in one batch; separate diagnostic"
+  },
+  {
+    "n": 10000,
+    "method": "gram",
+    "repeat": 1,
+    "distance_s": 0.035173000000213506,
+    "topk_s": 0.00309209999977611,
+    "scope": "single worker; all queries in one batch; separate diagnostic"
+  },
+  {
+    "n": 10000,
+    "method": "gram",
+    "repeat": 2,
+    "distance_s": 0.034992800000509305,
+    "topk_s": 0.003000900000188267,
+    "scope": "single worker; all queries in one batch; separate diagnostic"
+  },
+  {
+    "n": 30000,
+    "method": "direct",
+    "repeat": 0,
+    "distance_s": 1.200396200000796,
+    "topk_s": 0.012142800000219722,
+    "scope": "single worker; all queries in one batch; separate diagnostic"
+  },
+  {
+    "n": 30000,
+    "method": "direct",
+    "repeat": 1,
+    "distance_s": 1.215215100000023,
+    "topk_s": 0.011589799999455863,
+    "scope": "single worker; all queries in one batch; separate diagnostic"
+  },
+  {
+    "n": 30000,
+    "method": "direct",
+    "repeat": 2,
+    "distance_s": 1.1778647000001001,
+    "topk_s": 0.010133800000403426,
+    "scope": "single worker; all queries in one batch; separate diagnostic"
+  },
+  {
+    "n": 30000,
+    "method": "gram",
+    "repeat": 0,
+    "distance_s": 0.1488247000006595,
+    "topk_s": 0.012788899999577552,
+    "scope": "single worker; all queries in one batch; separate diagnostic"
+  },
+  {
+    "n": 30000,
+    "method": "gram",
+    "repeat": 1,
+    "distance_s": 0.1439779999991515,
+    "topk_s": 0.008961700000327255,
+    "scope": "single worker; all queries in one batch; separate diagnostic"
+  },
+  {
+    "n": 30000,
+    "method": "gram",
+    "repeat": 2,
+    "distance_s": 0.14614970000002359,
+    "topk_s": 0.013074299999971117,
+    "scope": "single worker; all queries in one batch; separate diagnostic"
+  },
+  {
+    "n": 60000,
+    "method": "direct",
+    "repeat": 0,
+    "distance_s": 2.363000800000009,
+    "topk_s": 0.015065900000081456,
+    "scope": "single worker; all queries in one batch; separate diagnostic"
+  },
+  {
+    "n": 60000,
+    "method": "direct",
+    "repeat": 1,
+    "distance_s": 2.409890099999757,
+    "topk_s": 0.01547019999998156,
+    "scope": "single worker; all queries in one batch; separate diagnostic"
+  },
+  {
+    "n": 60000,
+    "method": "direct",
+    "repeat": 2,
+    "distance_s": 2.4431325000005018,
+    "topk_s": 0.014595399999961955,
+    "scope": "single worker; all queries in one batch; separate diagnostic"
+  },
+  {
+    "n": 60000,
+    "method": "gram",
+    "repeat": 0,
+    "distance_s": 0.27890580000075715,
+    "topk_s": 0.013802499999655993,
+    "scope": "single worker; all queries in one batch; separate diagnostic"
+  },
+  {
+    "n": 60000,
+    "method": "gram",
+    "repeat": 1,
+    "distance_s": 0.2784364999997706,
+    "topk_s": 0.013965299999654235,
+    "scope": "single worker; all queries in one batch; separate diagnostic"
+  },
+  {
+    "n": 60000,
+    "method": "gram",
+    "repeat": 2,
+    "distance_s": 0.2936171999999715,
+    "topk_s": 0.02199469999959547,
+    "scope": "single worker; all queries in one batch; separate diagnostic"
+  }
+]

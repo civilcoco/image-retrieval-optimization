@@ -1,0 +1,50 @@
+[
+  {
+    "n": 1000,
+    "method": "direct",
+    "repeat": 0,
+    "distance_s": 0.003828599999906146,
+    "topk_s": 0.00019239999892306514,
+    "scope": "single worker; all queries in one batch; separate diagnostic"
+  },
+  {
+    "n": 1000,
+    "method": "direct",
+    "repeat": 1,
+    "distance_s": 0.00403339999866148,
+    "topk_s": 0.00023229999897012021,
+    "scope": "single worker; all queries in one batch; separate diagnostic"
+  },
+  {
+    "n": 1000,
+    "method": "direct",
+    "repeat": 2,
+    "distance_s": 0.00389779999932216,
+    "topk_s": 0.00018730000010691583,
+    "scope": "single worker; all queries in one batch; separate diagnostic"
+  },
+  {
+    "n": 1000,
+    "method": "gram",
+    "repeat": 0,
+    "distance_s": 0.0006052999997336883,
+    "topk_s": 0.00013649999891640618,
+    "scope": "single worker; all queries in one batch; separate diagnostic"
+  },
+  {
+    "n": 1000,
+    "method": "gram",
+    "repeat": 1,
+    "distance_s": 0.000509299999976065,
+    "topk_s": 0.00013020000005781185,
+    "scope": "single worker; all queries in one batch; separate diagnostic"
+  },
+  {
+    "n": 1000,
+    "method": "gram",
+    "repeat": 2,
+    "distance_s": 0.00044460000026447233,
+    "topk_s": 0.00013039999976172112,
+    "scope": "single worker; all queries in one batch; separate diagnostic"
+  }
+]

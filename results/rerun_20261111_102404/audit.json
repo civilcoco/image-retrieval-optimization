@@ -1,0 +1,8 @@
+{
+  "pass": true,
+  "timed_runs": 15,
+  "summary_rows": 5,
+  "complete_groups": true,
+  "matching_topk_digests": true,
+  "summary_recalculation": true
+}

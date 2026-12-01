@@ -1,0 +1,6 @@
+{
+  "pass": true,
+  "measurements": 15,
+  "one_shot_measurements": 15,
+  "all_topk_ids_and_distances_equal": true
+}

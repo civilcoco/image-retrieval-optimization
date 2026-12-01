@@ -1,0 +1,92 @@
+{
+  "batch": 16,
+  "workers": 8,
+  "development_database": 10000,
+  "development_query_range": [
+    9000,
+    9128
+  ],
+  "selection": "minimum median of 3 development repeats",
+  "medians": [
+    {
+      "batch": 8,
+      "workers": 1,
+      "seconds": 0.07329730000037671
+    },
+    {
+      "batch": 8,
+      "workers": 2,
+      "seconds": 0.040388700000221434
+    },
+    {
+      "batch": 8,
+      "workers": 4,
+      "seconds": 0.02813389999937499
+    },
+    {
+      "batch": 8,
+      "workers": 8,
+      "seconds": 0.016185600000426348
+    },
+    {
+      "batch": 16,
+      "workers": 1,
+      "seconds": 0.05593769999995857
+    },
+    {
+      "batch": 16,
+      "workers": 2,
+      "seconds": 0.029138800000509946
+    },
+    {
+      "batch": 16,
+      "workers": 4,
+      "seconds": 0.019187199999578297
+    },
+    {
+      "batch": 16,
+      "workers": 8,
+      "seconds": 0.013522700000066834
+    },
+    {
+      "batch": 32,
+      "workers": 1,
+      "seconds": 0.046055100000558014
+    },
+    {
+      "batch": 32,
+      "workers": 2,
+      "seconds": 0.025201899999956368
+    },
+    {
+      "batch": 32,
+      "workers": 4,
+      "seconds": 0.017053100000339327
+    },
+    {
+      "batch": 32,
+      "workers": 8,
+      "seconds": 0.016640600000755512
+    },
+    {
+      "batch": 64,
+      "workers": 1,
+      "seconds": 0.04025030000047991
+    },
+    {
+      "batch": 64,
+      "workers": 2,
+      "seconds": 0.02258429999983491
+    },
+    {
+      "batch": 64,
+      "workers": 4,
+      "seconds": 0.022742699999980687
+    },
+    {
+      "batch": 64,
+      "workers": 8,
+      "seconds": 0.02257259999987582
+    }
+  ]
+}

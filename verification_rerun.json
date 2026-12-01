@@ -1,0 +1,27 @@
+{
+  "pass": true,
+  "tests": [
+    {
+      "test": "exhaustive_scalar_identity",
+      "pairs": 65536,
+      "pass": true
+    },
+    {
+      "test": "integer_oracle_edge_cases",
+      "configurations": 90,
+      "pass": true
+    },
+    {
+      "test": "empty_and_invalid_inputs",
+      "checks": 7,
+      "pass": true
+    },
+    {
+      "test": "real_database_all_distances",
+      "distances": 960000,
+      "max_absolute_error": 0.0,
+      "pass": true
+    }
+  ],
+  "scope": "uint8 image inputs and float64 arithmetic; no claim of whole-program formal proof"
+}

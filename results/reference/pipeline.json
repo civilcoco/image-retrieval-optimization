@@ -1,0 +1,61 @@
+{
+  "rows": [
+    {
+      "data_s": 0.19633880000037607,
+      "prepare_s": 0.1105360000001383,
+      "query_s": 0.07063500000003842,
+      "digest": "c4614af48bd68e9bfd5642e4f01ba1e49c0433903d6e4d640396485ab6010d25",
+      "variant": "gram_w",
+      "repeat": 0,
+      "total_process_s": 0.8608516000003874
+    },
+    {
+      "data_s": 0.20274109999991197,
+      "prepare_s": 0.08791670000027807,
+      "query_s": 2.4567240999995192,
+      "digest": "c4614af48bd68e9bfd5642e4f01ba1e49c0433903d6e4d640396485ab6010d25",
+      "variant": "direct_1",
+      "repeat": 0,
+      "total_process_s": 3.2150114000005487
+    },
+    {
+      "data_s": 0.19609620000028372,
+      "prepare_s": 0.10774669999955222,
+      "query_s": 0.06693910000012693,
+      "digest": "c4614af48bd68e9bfd5642e4f01ba1e49c0433903d6e4d640396485ab6010d25",
+      "variant": "gram_w",
+      "repeat": 1,
+      "total_process_s": 0.868729799999528
+    },
+    {
+      "data_s": 0.19781680000050983,
+      "prepare_s": 0.08815159999994648,
+      "query_s": 2.423024400000031,
+      "digest": "c4614af48bd68e9bfd5642e4f01ba1e49c0433903d6e4d640396485ab6010d25",
+      "variant": "direct_1",
+      "repeat": 1,
+      "total_process_s": 3.2127702999996472
+    },
+    {
+      "data_s": 0.1945780999994895,
+      "prepare_s": 0.10812600000008388,
+      "query_s": 0.0675217000007251,
+      "digest": "c4614af48bd68e9bfd5642e4f01ba1e49c0433903d6e4d640396485ab6010d25",
+      "variant": "gram_w",
+      "repeat": 2,
+      "total_process_s": 0.8631647000001976
+    },
+    {
+      "data_s": 0.20126520000030723,
+      "prepare_s": 0.0888334000001123,
+      "query_s": 2.40184760000011,
+      "digest": "c4614af48bd68e9bfd5642e4f01ba1e49c0433903d6e4d640396485ab6010d25",
+      "variant": "direct_1",
+      "repeat": 2,
+      "total_process_s": 3.167836100000386
+    }
+  ],
+  "n": 60000,
+  "queries": 128,
+  "scope": "fresh Python process; imports + checksummed local gzip loading + decode + index + top-k; OS page cache uncontrolled; network download excluded"
+}

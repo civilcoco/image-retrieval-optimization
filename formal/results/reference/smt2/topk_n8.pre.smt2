@@ -1,0 +1,42 @@
+; For any 8 integer distances and every legal k, selection equals lexicographic rank<k
+; expected: sat
+(set-option :timeout 30000)
+; benchmark generated from python API
+(set-info :status unknown)
+(declare-fun k_8 () Int)
+(declare-fun threshold_8 () Int)
+(declare-fun d_8_7 () Int)
+(declare-fun d_8_6 () Int)
+(declare-fun d_8_5 () Int)
+(declare-fun d_8_4 () Int)
+(declare-fun d_8_3 () Int)
+(declare-fun d_8_2 () Int)
+(declare-fun d_8_1 () Int)
+(declare-fun d_8_0 () Int)
+(assert
+ (>= k_8 1))
+(assert
+ (<= k_8 8))
+(assert
+ (let ((?x27647 (+ (ite (< d_8_0 threshold_8) 1 0) (ite (< d_8_1 threshold_8) 1 0) (ite (< d_8_2 threshold_8) 1 0) (ite (< d_8_3 threshold_8) 1 0) (ite (< d_8_4 threshold_8) 1 0) (ite (< d_8_5 threshold_8) 1 0) (ite (< d_8_6 threshold_8) 1 0) (ite (< d_8_7 threshold_8) 1 0))))
+ (< ?x27647 k_8)))
+(assert
+ (let (($x10848 (= d_8_7 threshold_8)))
+(let ((?x31767 (ite $x10848 1 0)))
+(let (($x28189 (= d_8_6 threshold_8)))
+(let ((?x26483 (ite $x28189 1 0)))
+(let (($x27016 (= d_8_5 threshold_8)))
+(let ((?x26344 (ite $x27016 1 0)))
+(let (($x27015 (= d_8_4 threshold_8)))
+(let ((?x27022 (ite $x27015 1 0)))
+(let (($x32411 (= d_8_3 threshold_8)))
+(let ((?x32046 (ite $x32411 1 0)))
+(let (($x29651 (= d_8_2 threshold_8)))
+(let ((?x33027 (ite $x29651 1 0)))
+(let (($x27630 (= d_8_1 threshold_8)))
+(let ((?x17785 (ite $x27630 1 0)))
+(let (($x29669 (= d_8_0 threshold_8)))
+(let ((?x32734 (ite $x29669 1 0)))
+(let ((?x27647 (+ (ite (< d_8_0 threshold_8) 1 0) (ite (< d_8_1 threshold_8) 1 0) (ite (< d_8_2 threshold_8) 1 0) (ite (< d_8_3 threshold_8) 1 0) (ite (< d_8_4 threshold_8) 1 0) (ite (< d_8_5 threshold_8) 1 0) (ite (< d_8_6 threshold_8) 1 0) (ite (< d_8_7 threshold_8) 1 0))))
+(<= k_8 (+ ?x27647 (+ ?x32734 ?x17785 ?x33027 ?x32046 ?x27022 ?x26344 ?x26483 ?x31767)))))))))))))))))))))
+(check-sat)

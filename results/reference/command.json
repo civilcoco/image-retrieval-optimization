@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "D:\\ecnu\\课程\\系统优化\\llvm_dataflow_sccp_presentation\\L8作业_图像检索优化\\src\\experiment.py",
+    "--out",
+    "D:\\ecnu\\课程\\系统优化\\llvm_dataflow_sccp_presentation\\L8作业_图像检索优化\\results\\reference"
+  ],
+  "seed": 814,
+  "queries": [
+    0,
+    128
+  ],
+  "database_selection": "first N official training images",
+  "sizes": [
+    10000,
+    30000,
+    60000
+  ],
+  "timing_scope": "resident index: query conversion + distances + deterministic top-k + thread pool lifetime"
+}

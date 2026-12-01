@@ -1,0 +1,12 @@
+# Versions used for the reference run (MKL backend details: results/reference/env.json).
+numpy==2.5.3
+scipy==1.18.1
+threadpoolctl==3.7.0
+psutil==7.2.2
+# SMT model verification. A fixed Win64 wheel is bundled under formal/wheels.
+z3-solver==4.15.4.0
+# Report regeneration only:
+matplotlib>=3.9,<4
+reportlab==5.1.0
+pypdf>=5,<7
+Pillow>=10

@@ -1,0 +1,18 @@
+[
+  {
+    "file": "train-images-idx3-ubyte.gz",
+    "source": "https://storage.googleapis.com/tensorflow/tf-keras-datasets/train-images-idx3-ubyte.gz",
+    "images": 60000,
+    "bytes": 26421880,
+    "md5": "8d4fb7e6c68d591d4c3dfef9ec88bf0d",
+    "sha256": "3aede38d61863908ad78613f6a32ed271626dd12800ba2636569512369268a84"
+  },
+  {
+    "file": "t10k-images-idx3-ubyte.gz",
+    "source": "https://storage.googleapis.com/tensorflow/tf-keras-datasets/t10k-images-idx3-ubyte.gz",
+    "images": 10000,
+    "bytes": 4422102,
+    "md5": "bef4ecab320f06d8554ea6380940ec79",
+    "sha256": "346e55b948d973a97e58d2351dde16a484bd415d4595297633bb08f03db6a073"
+  }
+]

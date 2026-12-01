@@ -1,0 +1,27 @@
+{
+  "direct_1": [
+    "direct",
+    16,
+    1
+  ],
+  "direct_w": [
+    "direct",
+    16,
+    8
+  ],
+  "gram_1": [
+    "gram",
+    16,
+    1
+  ],
+  "gram_w": [
+    "gram",
+    16,
+    8
+  ],
+  "gram_querywise": [
+    "gram",
+    1,
+    1
+  ]
+}

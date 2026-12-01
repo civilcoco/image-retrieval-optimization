@@ -1,0 +1,10 @@
+{
+  "pass": true,
+  "pdf_pages": 10,
+  "pdf_text_characters": 10166,
+  "core_sources_match_experiment": true,
+  "formal_theorems_unsat": 26,
+  "formal_negative_controls_sat": 5,
+  "formal_cli_replay_queries": 62,
+  "note": "PDF appearance is inspected separately via rendered page images"
+}

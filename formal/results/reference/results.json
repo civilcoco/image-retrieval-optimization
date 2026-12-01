@@ -1,0 +1,694 @@
+{
+  "pass": true,
+  "solver": "Z3 4.15.4.0",
+  "theorems_unsat": 26,
+  "mutants_sat": 5,
+  "nonvacuity_checks_sat": 31,
+  "obligations": [
+    {
+      "name": "distance_scalar",
+      "group": "distance",
+      "description": "Unrestricted integer coordinate identity",
+      "preconditions": "sat",
+      "result": "unsat",
+      "seconds": 0.04211380000015197,
+      "files": [
+        {
+          "file": "smt2/distance_scalar.pre.smt2",
+          "expected": "sat",
+          "sha256": "d60a0c255368d2d7ca2d57fc2334cd84f356d7086b35269d6d64dc01558576fb"
+        },
+        {
+          "file": "smt2/distance_scalar.query.smt2",
+          "expected": "unsat",
+          "sha256": "281893106085add1509611fbff508a1310b20cb899ee7969cba7527369dcdd01"
+        }
+      ],
+      "counterexample": null
+    },
+    {
+      "name": "distance_base",
+      "group": "distance",
+      "description": "Empty-vector invariant D=A+B-2C",
+      "preconditions": "sat",
+      "result": "unsat",
+      "seconds": 0.004331999998612446,
+      "files": [
+        {
+          "file": "smt2/distance_base.pre.smt2",
+          "expected": "sat",
+          "sha256": "9f774a9663a362904cf68a5539874304b6a645300756f109f7b56a2c612417a3"
+        },
+        {
+          "file": "smt2/distance_base.query.smt2",
+          "expected": "unsat",
+          "sha256": "7968b80e289be4773a011eaf2ca43f3d71386d6c90e1deeb765a571012beb5fb"
+        }
+      ],
+      "counterexample": null
+    },
+    {
+      "name": "distance_induction",
+      "group": "distance",
+      "description": "Preserve distance identity when appending an arbitrary integer coordinate",
+      "preconditions": "sat",
+      "result": "unsat",
+      "seconds": 0.055121800000051735,
+      "files": [
+        {
+          "file": "smt2/distance_induction.pre.smt2",
+          "expected": "sat",
+          "sha256": "e990fc552e1cffc02c13626382f6038c129fd4e1484699eef0188adfacf51078"
+        },
+        {
+          "file": "smt2/distance_induction.query.smt2",
+          "expected": "unsat",
+          "sha256": "540824a7312162646bf6eee25dad5bca479f2f69250a12722bf05ca3c0822173"
+        }
+      ],
+      "counterexample": null
+    },
+    {
+      "name": "pixel_product_bounds",
+      "group": "range",
+      "description": "uint8 product and squared-difference bounds",
+      "preconditions": "sat",
+      "result": "unsat",
+      "seconds": 0.025918699999238015,
+      "files": [
+        {
+          "file": "smt2/pixel_product_bounds.pre.smt2",
+          "expected": "sat",
+          "sha256": "a6fe5d5dba45f6f35e47f884a410484c7928e9a3cce9b442096d434001233539"
+        },
+        {
+          "file": "smt2/pixel_product_bounds.query.smt2",
+          "expected": "unsat",
+          "sha256": "d978634ce61443e921f2f893ab4037883e326d7c2a47042d5587afa06571449a"
+        }
+      ],
+      "counterexample": null
+    },
+    {
+      "name": "sum_bound_base",
+      "group": "range",
+      "description": "Empty accumulator is in the sum bound",
+      "preconditions": "sat",
+      "result": "unsat",
+      "seconds": 0.004611199999999371,
+      "files": [
+        {
+          "file": "smt2/sum_bound_base.pre.smt2",
+          "expected": "sat",
+          "sha256": "377ddca478f958c7c3ee24f1491ee79804068930cf806ae085253951db8e4b57"
+        },
+        {
+          "file": "smt2/sum_bound_base.query.smt2",
+          "expected": "unsat",
+          "sha256": "54f9d86ede19349b06d02a7b24a722b7c4bceb89b55483819c2e11969fac98c3"
+        }
+      ],
+      "counterexample": null
+    },
+    {
+      "name": "sum_bound_induction",
+      "group": "range",
+      "description": "Accumulator range for any prefix through dimension 784",
+      "preconditions": "sat",
+      "result": "unsat",
+      "seconds": 0.005006499999581138,
+      "files": [
+        {
+          "file": "smt2/sum_bound_induction.pre.smt2",
+          "expected": "sat",
+          "sha256": "d7b779eaaab6341a63ccfa06008140ac38cc4963b55b5dc295ea43c57c1be5dc"
+        },
+        {
+          "file": "smt2/sum_bound_induction.query.smt2",
+          "expected": "unsat",
+          "sha256": "4694771a36c527f973556ac3f7adcfe72a32a8c1c5ccf3c0e10b87b8d0d105b8"
+        }
+      ],
+      "counterexample": null
+    },
+    {
+      "name": "gram_intermediate_bounds",
+      "group": "range",
+      "description": "Every in-place Gram expression intermediate fits signed 28 bits",
+      "preconditions": "sat",
+      "result": "unsat",
+      "seconds": 0.005865500001164037,
+      "files": [
+        {
+          "file": "smt2/gram_intermediate_bounds.pre.smt2",
+          "expected": "sat",
+          "sha256": "76b28a43605575879253f85a26ae2b1836e03bc9a381d7cb83f4071ee79cc19d"
+        },
+        {
+          "file": "smt2/gram_intermediate_bounds.query.smt2",
+          "expected": "unsat",
+          "sha256": "842bac66de984138a9ea73ff90cb4adbda2fc6f55a5354c80994276ee7fc26f5"
+        }
+      ],
+      "counterexample": null
+    },
+    {
+      "name": "binary64_integer_roundtrip",
+      "group": "ieee754",
+      "description": "All signed 28-bit integers survive binary64 conversion and return",
+      "preconditions": "sat",
+      "result": "unsat",
+      "seconds": 0.12247610000122222,
+      "files": [
+        {
+          "file": "smt2/binary64_integer_roundtrip.pre.smt2",
+          "expected": "sat",
+          "sha256": "bea51e60ae681c8f22aac2ed82809584b114f080d043f9ec5ad5ab1d9e514531"
+        },
+        {
+          "file": "smt2/binary64_integer_roundtrip.query.smt2",
+          "expected": "unsat",
+          "sha256": "1ee0039cbbb204094026d43b095f02e1bf50b33d73d1af97a7961ff5146a9252"
+        }
+      ],
+      "counterexample": null
+    },
+    {
+      "name": "binary64_pixel_multiply",
+      "group": "ieee754",
+      "description": "IEEE-754 binary64 multiplication equals widened uint8 product",
+      "preconditions": "sat",
+      "result": "unsat",
+      "seconds": 11.070847500001037,
+      "files": [
+        {
+          "file": "smt2/binary64_pixel_multiply.pre.smt2",
+          "expected": "sat",
+          "sha256": "b23a351e242011c492f420dd6d2660edc52bcd789837c4f4878993ce798abb8a"
+        },
+        {
+          "file": "smt2/binary64_pixel_multiply.query.smt2",
+          "expected": "unsat",
+          "sha256": "a6a9c4eaffbf2bf48153a868f84c59c1399fef95f3a0b9c0e26c6be99714e13e"
+        }
+      ],
+      "counterexample": null
+    },
+    {
+      "name": "topk_n1",
+      "group": "topk",
+      "description": "For any 1 integer distances and every legal k, selection equals lexicographic rank<k",
+      "preconditions": "sat",
+      "result": "unsat",
+      "seconds": 0.012806700000510318,
+      "files": [
+        {
+          "file": "smt2/topk_n1.pre.smt2",
+          "expected": "sat",
+          "sha256": "99ba4e456cd261982e59bc200f499e679b91edd52e21df7f05fc8d0dd106239e"
+        },
+        {
+          "file": "smt2/topk_n1.query.smt2",
+          "expected": "unsat",
+          "sha256": "0d1c866bc87ab0bf147d7af07b79dd9575fa7bd771d8be6f8a913386456cee99"
+        }
+      ],
+      "counterexample": null
+    },
+    {
+      "name": "topk_n2",
+      "group": "topk",
+      "description": "For any 2 integer distances and every legal k, selection equals lexicographic rank<k",
+      "preconditions": "sat",
+      "result": "unsat",
+      "seconds": 0.008941100000811275,
+      "files": [
+        {
+          "file": "smt2/topk_n2.pre.smt2",
+          "expected": "sat",
+          "sha256": "5ea161c1742f4745d1cb12f63df5b214398bd0f044c4f1567b088514eb238a13"
+        },
+        {
+          "file": "smt2/topk_n2.query.smt2",
+          "expected": "unsat",
+          "sha256": "4574489fc075cf66847a8a820d3a8aa796cdb104d4b9e05539147a3a77cff68b"
+        }
+      ],
+      "counterexample": null
+    },
+    {
+      "name": "topk_n3",
+      "group": "topk",
+      "description": "For any 3 integer distances and every legal k, selection equals lexicographic rank<k",
+      "preconditions": "sat",
+      "result": "unsat",
+      "seconds": 0.01080299999921408,
+      "files": [
+        {
+          "file": "smt2/topk_n3.pre.smt2",
+          "expected": "sat",
+          "sha256": "cf8b73450c7aee8893b8b396e0e557d2adce0a50dfe4e60246c6b649f5d590fb"
+        },
+        {
+          "file": "smt2/topk_n3.query.smt2",
+          "expected": "unsat",
+          "sha256": "ce7b3d68b1f95675f3313a25ab8db7f22b2710e9a3ade168c959cd27990057f0"
+        }
+      ],
+      "counterexample": null
+    },
+    {
+      "name": "topk_n4",
+      "group": "topk",
+      "description": "For any 4 integer distances and every legal k, selection equals lexicographic rank<k",
+      "preconditions": "sat",
+      "result": "unsat",
+      "seconds": 0.020885599999019178,
+      "files": [
+        {
+          "file": "smt2/topk_n4.pre.smt2",
+          "expected": "sat",
+          "sha256": "abd80d5b444ffd896f7929e08e4618bfab576135f7228fc92d53c4fa4e27d834"
+        },
+        {
+          "file": "smt2/topk_n4.query.smt2",
+          "expected": "unsat",
+          "sha256": "0a00524c54021d8cad61afaf11b404d8ff79cf0b3c743181e6e398d755622876"
+        }
+      ],
+      "counterexample": null
+    },
+    {
+      "name": "topk_n5",
+      "group": "topk",
+      "description": "For any 5 integer distances and every legal k, selection equals lexicographic rank<k",
+      "preconditions": "sat",
+      "result": "unsat",
+      "seconds": 0.042086699999345,
+      "files": [
+        {
+          "file": "smt2/topk_n5.pre.smt2",
+          "expected": "sat",
+          "sha256": "44834b178a2e0d60b7d3dade07190fcd7a9911034893fc745f244d069ac0ef6c"
+        },
+        {
+          "file": "smt2/topk_n5.query.smt2",
+          "expected": "unsat",
+          "sha256": "4aa1ade52ccd314122fa01868b96f1b56b3d572b6527b740f0e828c45c1654fd"
+        }
+      ],
+      "counterexample": null
+    },
+    {
+      "name": "topk_n6",
+      "group": "topk",
+      "description": "For any 6 integer distances and every legal k, selection equals lexicographic rank<k",
+      "preconditions": "sat",
+      "result": "unsat",
+      "seconds": 0.09323459999905026,
+      "files": [
+        {
+          "file": "smt2/topk_n6.pre.smt2",
+          "expected": "sat",
+          "sha256": "e8dbbfac47b0e5e8e97f6c4a781a6df590873eadf5c2370f747dea3067dfbdee"
+        },
+        {
+          "file": "smt2/topk_n6.query.smt2",
+          "expected": "unsat",
+          "sha256": "8734368e8a19887546d300367947bf68fac088a95c88f360e255547f5512b390"
+        }
+      ],
+      "counterexample": null
+    },
+    {
+      "name": "topk_n7",
+      "group": "topk",
+      "description": "For any 7 integer distances and every legal k, selection equals lexicographic rank<k",
+      "preconditions": "sat",
+      "result": "unsat",
+      "seconds": 0.2397560000008525,
+      "files": [
+        {
+          "file": "smt2/topk_n7.pre.smt2",
+          "expected": "sat",
+          "sha256": "8c25c81906adc8690a607421695c2dc0dbcc8abded24fd3508ef0a7e972876cb"
+        },
+        {
+          "file": "smt2/topk_n7.query.smt2",
+          "expected": "unsat",
+          "sha256": "cf858769348ed75a244d41d92190aef1d2c77570999f2342cb8b5336775774a2"
+        }
+      ],
+      "counterexample": null
+    },
+    {
+      "name": "topk_n8",
+      "group": "topk",
+      "description": "For any 8 integer distances and every legal k, selection equals lexicographic rank<k",
+      "preconditions": "sat",
+      "result": "unsat",
+      "seconds": 0.7513104999998177,
+      "files": [
+        {
+          "file": "smt2/topk_n8.pre.smt2",
+          "expected": "sat",
+          "sha256": "55e2dfa5f58cad3c254447b5857b5795bc06eb8348e8362069ea80a9c6cd76b7"
+        },
+        {
+          "file": "smt2/topk_n8.query.smt2",
+          "expected": "unsat",
+          "sha256": "24e8355e1f4368ac5a328ac854d0d19fcc86e38baecaa5b885e59067c2d11e19"
+        }
+      ],
+      "counterexample": null
+    },
+    {
+      "name": "topk_n12_k10",
+      "group": "topk",
+      "description": "Exact Top-10 membership for any 12 integer distances, including all ties",
+      "preconditions": "sat",
+      "result": "unsat",
+      "seconds": 15.726200600000084,
+      "files": [
+        {
+          "file": "smt2/topk_n12_k10.pre.smt2",
+          "expected": "sat",
+          "sha256": "686b9c2839de70844f0750afd7ed11baa20b619b90a61c176846704907600cf6"
+        },
+        {
+          "file": "smt2/topk_n12_k10.query.smt2",
+          "expected": "unsat",
+          "sha256": "c7a6b181af86a8866569f72421dcbf46e03d2e395811e4b1ccb7883f45c7828d"
+        }
+      ],
+      "counterexample": null
+    },
+    {
+      "name": "topk_rank_contract",
+      "group": "topk",
+      "description": "Any-size rank lemma under explicit exact count/rank contracts",
+      "preconditions": "sat",
+      "result": "unsat",
+      "seconds": 0.00972399999955087,
+      "files": [
+        {
+          "file": "smt2/topk_rank_contract.pre.smt2",
+          "expected": "sat",
+          "sha256": "34aa6b71d3ee25fa21264be2c8f45d4bb53e8c52e885ed00e155907cf05b19df"
+        },
+        {
+          "file": "smt2/topk_rank_contract.query.smt2",
+          "expected": "unsat",
+          "sha256": "bd29f4e75d991f385e8a66c888092de80288d707a372f4fcb63566c309f73f4f"
+        }
+      ],
+      "counterexample": null
+    },
+    {
+      "name": "lex_order_total",
+      "group": "ordering",
+      "description": "Distinct IDs yield a strict total order for (distance, ID)",
+      "preconditions": "sat",
+      "result": "unsat",
+      "seconds": 0.005567600001086248,
+      "files": [
+        {
+          "file": "smt2/lex_order_total.pre.smt2",
+          "expected": "sat",
+          "sha256": "e5c4b44a847176dbfed6e61380783e26ac182798d85dd389b079be7b3ffb7cc7"
+        },
+        {
+          "file": "smt2/lex_order_total.query.smt2",
+          "expected": "unsat",
+          "sha256": "2abe9c3702a725deaa401fe50f2f1228aa15e1c98377fccb86b4ca6a0c8ed4d4"
+        }
+      ],
+      "counterexample": null
+    },
+    {
+      "name": "lex_order_transitive",
+      "group": "ordering",
+      "description": "Lexicographic distance/ID order is transitive",
+      "preconditions": "sat",
+      "result": "unsat",
+      "seconds": 0.0078776000009384,
+      "files": [
+        {
+          "file": "smt2/lex_order_transitive.pre.smt2",
+          "expected": "sat",
+          "sha256": "94171cf1f14bac173596dc2fb149d143ceacd485061ffeb33b8440f1abdcdfb8"
+        },
+        {
+          "file": "smt2/lex_order_transitive.query.smt2",
+          "expected": "unsat",
+          "sha256": "968767d2817e22d44d4625ba4726ec2d5dc3d315b2b4be5ffb341e0d5c709fd1"
+        }
+      ],
+      "counterexample": null
+    },
+    {
+      "name": "blocks_cover",
+      "group": "parallel",
+      "description": "Every query in any nonempty request belongs to a valid batch=16 block",
+      "preconditions": "sat",
+      "result": "unsat",
+      "seconds": 0.011593199998969794,
+      "files": [
+        {
+          "file": "smt2/blocks_cover.pre.smt2",
+          "expected": "sat",
+          "sha256": "65dcc65c63ab66d3727e4fa7bf2a7127e2dafc636a5cca6232de173a0ae0dd44"
+        },
+        {
+          "file": "smt2/blocks_cover.query.smt2",
+          "expected": "unsat",
+          "sha256": "1eec824a738911d3b01a5d96eb701cc781e46469619817605cecc2ad227403a6"
+        }
+      ],
+      "counterexample": null
+    },
+    {
+      "name": "blocks_disjoint",
+      "group": "parallel",
+      "description": "Distinct batch starts cannot contain the same query",
+      "preconditions": "sat",
+      "result": "unsat",
+      "seconds": 0.005350199999156757,
+      "files": [
+        {
+          "file": "smt2/blocks_disjoint.pre.smt2",
+          "expected": "sat",
+          "sha256": "c9151c5db9163e71fa3ba1eae57aa468021782a238bfc688d352b6784d5f84c4"
+        },
+        {
+          "file": "smt2/blocks_disjoint.query.smt2",
+          "expected": "unsat",
+          "sha256": "536245b5c96a72c6c413838b120165f070db2f34fa42753f0f44c73fc7f6c389"
+        }
+      ],
+      "counterexample": null
+    },
+    {
+      "name": "blocks_tail",
+      "group": "parallel",
+      "description": "Last block ends exactly at M, including nonmultiples of 16",
+      "preconditions": "sat",
+      "result": "unsat",
+      "seconds": 0.005424699998911819,
+      "files": [
+        {
+          "file": "smt2/blocks_tail.pre.smt2",
+          "expected": "sat",
+          "sha256": "952b7cb854f42ef47d459eaa9cfb1717003775d4eb3dfcf6c7368f4cb6445edd"
+        },
+        {
+          "file": "smt2/blocks_tail.query.smt2",
+          "expected": "unsat",
+          "sha256": "ca3fe43ca48b2d9630c677614a2db9e29b513a0ed230eeb2dc764dba89b18d47"
+        }
+      ],
+      "counterexample": null
+    },
+    {
+      "name": "blocks_ordered_join",
+      "group": "parallel",
+      "description": "Ordered map/concatenation restores the original query position",
+      "preconditions": "sat",
+      "result": "unsat",
+      "seconds": 0.0067168000005040085,
+      "files": [
+        {
+          "file": "smt2/blocks_ordered_join.pre.smt2",
+          "expected": "sat",
+          "sha256": "7d402fcd0baa5a5fd6352e1092b2d368cdf7b171e10edfd42c0b7c5dd314c89d"
+        },
+        {
+          "file": "smt2/blocks_ordered_join.query.smt2",
+          "expected": "unsat",
+          "sha256": "efc2a4468fbeff22dd3d80995cb58f66b598a985110e3831133d3661f50d7dc4"
+        }
+      ],
+      "counterexample": null
+    },
+    {
+      "name": "blocks_empty",
+      "group": "parallel",
+      "description": "Empty requests have no valid query index",
+      "preconditions": "sat",
+      "result": "unsat",
+      "seconds": 0.004338799999459297,
+      "files": [
+        {
+          "file": "smt2/blocks_empty.pre.smt2",
+          "expected": "sat",
+          "sha256": "5fb5ee03554634daa466e2d443513fa57b861e740c2059370cc28df215f8f5e0"
+        },
+        {
+          "file": "smt2/blocks_empty.query.smt2",
+          "expected": "unsat",
+          "sha256": "cb59212121cf9184ffb77f5de93a4108442010ef5d14d999643a3ecebf7d3879"
+        }
+      ],
+      "counterexample": null
+    },
+    {
+      "name": "mutant_missing_factor_two",
+      "group": "negative",
+      "description": "Wrong Gram coefficient is detected",
+      "preconditions": "sat",
+      "result": "sat",
+      "seconds": 0.017578300001332536,
+      "files": [
+        {
+          "file": "smt2/mutant_missing_factor_two.pre.smt2",
+          "expected": "sat",
+          "sha256": "9cf134ee607d9b3f007f8f606afe0ed1f7039c5d84cdb4ff374981a697970047"
+        },
+        {
+          "file": "smt2/mutant_missing_factor_two.query.smt2",
+          "expected": "sat",
+          "sha256": "be66d55bc974dca907c65b0bfdc31d1a59a1aaca86937e22e67fccbec7be8561"
+        }
+      ],
+      "counterexample": {
+        "a": 232,
+        "b": 255
+      }
+    },
+    {
+      "name": "mutant_reverse_tie",
+      "group": "negative",
+      "description": "Taking the last equal-distance ID violates Top-1 order",
+      "preconditions": "sat",
+      "result": "sat",
+      "seconds": 0.005936800000199582,
+      "files": [
+        {
+          "file": "smt2/mutant_reverse_tie.pre.smt2",
+          "expected": "sat",
+          "sha256": "9bcf5f20d9419fba5d0ff02e5912d2fee10f863c9ee477939ac918c457fc3eb8"
+        },
+        {
+          "file": "smt2/mutant_reverse_tie.query.smt2",
+          "expected": "sat",
+          "sha256": "6ccfb8ca3d93623f85a59d329fd9e4e7a16e18198237c3d1e666eb46fbd4ac5d"
+        }
+      ],
+      "counterexample": {
+        "d0": 0,
+        "d1": 0
+      }
+    },
+    {
+      "name": "mutant_drop_tail",
+      "group": "negative",
+      "description": "Using floor division for the number of blocks loses queries",
+      "preconditions": "sat",
+      "result": "sat",
+      "seconds": 0.005561399999351124,
+      "files": [
+        {
+          "file": "smt2/mutant_drop_tail.pre.smt2",
+          "expected": "sat",
+          "sha256": "da3674483b949382fe14f9798bbd9ec2158e55c9c3a41ed9df5262e47ccaf776"
+        },
+        {
+          "file": "smt2/mutant_drop_tail.query.smt2",
+          "expected": "sat",
+          "sha256": "770be14d32051a970bf7d902e6f46e9bc1ab4a40f638aefc15ebc122f699dc54"
+        }
+      ],
+      "counterexample": {
+        "M": 1,
+        "i": 0
+      }
+    },
+    {
+      "name": "mutant_completion_order",
+      "group": "negative",
+      "description": "Concatenating completed blocks in reverse order misplaces results",
+      "preconditions": "sat",
+      "result": "sat",
+      "seconds": 0.00550440000006347,
+      "files": [
+        {
+          "file": "smt2/mutant_completion_order.pre.smt2",
+          "expected": "sat",
+          "sha256": "61f2f55a991a350b54ad4b3278edd4c8eae1a0f07cf38116c4e17fae742dc315"
+        },
+        {
+          "file": "smt2/mutant_completion_order.query.smt2",
+          "expected": "sat",
+          "sha256": "b74ccc0d46e4694c42259ed84055843cc916db425ecc1240c09fa603db2a269b"
+        }
+      ],
+      "counterexample": {
+        "M": 32,
+        "i": 0
+      }
+    },
+    {
+      "name": "mutant_float32",
+      "group": "negative",
+      "description": "Replacing binary64 by binary32 loses integer information",
+      "preconditions": "sat",
+      "result": "sat",
+      "seconds": 0.02230059999965306,
+      "files": [
+        {
+          "file": "smt2/mutant_float32.pre.smt2",
+          "expected": "sat",
+          "sha256": "6188d990f480a8b1b5a6c5762b18c7b1460edde6dee1176081723c4b5ba49612"
+        },
+        {
+          "file": "smt2/mutant_float32.query.smt2",
+          "expected": "sat",
+          "sha256": "c49091ceb587964c9229e946691f3412533194f2bc0c59a7cbd5dbf12219489d"
+        }
+      ],
+      "counterexample": {
+        "integer": 33554431
+      }
+    }
+  ],
+  "implementation_bridge": {
+    "topk_exhaustive_cases": 6015,
+    "max_n": 6,
+    "distance_values": [
+      0,
+      1,
+      2
+    ],
+    "mutant_counterexamples_replayed": 5,
+    "parallel_real_cases": 3
+  },
+  "scope": "SMT verification of explicit algorithm contracts, not end-to-end verification of Python/NumPy/BLAS binaries",
+  "trusted": [
+    "Z3 solver and SMT-LIB semantics",
+    "manual model-to-source mapping",
+    "NumPy partition/flatnonzero/lexsort contracts",
+    "IEEE-754 exact-representable-result rounding theorem",
+    "NumPy/BLAS uses binary64 without reduced-precision arithmetic",
+    "Executor.map preserves input order"
+  ]
+}

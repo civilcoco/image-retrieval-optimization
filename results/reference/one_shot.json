@@ -1,0 +1,317 @@
+[
+  {
+    "n": 10000,
+    "variant": "gram_w",
+    "repeat": 0,
+    "seconds": 0.03202419999979611,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 10000,
+    "variant": "direct_w",
+    "repeat": 0,
+    "seconds": 0.08733519999987038,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 10000,
+    "variant": "gram_1",
+    "repeat": 0,
+    "seconds": 0.0731101999999737,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 10000,
+    "variant": "direct_1",
+    "repeat": 0,
+    "seconds": 0.42787350000071456,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 10000,
+    "variant": "gram_querywise",
+    "repeat": 0,
+    "seconds": 0.25658060000023397,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 10000,
+    "variant": "direct_w",
+    "repeat": 1,
+    "seconds": 0.08785810000063066,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 10000,
+    "variant": "direct_1",
+    "repeat": 1,
+    "seconds": 0.4366436000000249,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 10000,
+    "variant": "gram_1",
+    "repeat": 1,
+    "seconds": 0.0786828999998761,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 10000,
+    "variant": "gram_w",
+    "repeat": 1,
+    "seconds": 0.03251009999985399,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 10000,
+    "variant": "gram_querywise",
+    "repeat": 1,
+    "seconds": 0.26405629999953817,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 10000,
+    "variant": "gram_1",
+    "repeat": 2,
+    "seconds": 0.07649390000005951,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 10000,
+    "variant": "gram_w",
+    "repeat": 2,
+    "seconds": 0.03318459999991319,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 10000,
+    "variant": "direct_w",
+    "repeat": 2,
+    "seconds": 0.08648939999966387,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 10000,
+    "variant": "direct_1",
+    "repeat": 2,
+    "seconds": 0.41254060000028403,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 10000,
+    "variant": "gram_querywise",
+    "repeat": 2,
+    "seconds": 0.26335889999973006,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 30000,
+    "variant": "direct_1",
+    "repeat": 0,
+    "seconds": 1.213349300000118,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 30000,
+    "variant": "direct_w",
+    "repeat": 0,
+    "seconds": 0.21707269999933487,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 30000,
+    "variant": "gram_w",
+    "repeat": 0,
+    "seconds": 0.06789829999979702,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 30000,
+    "variant": "gram_1",
+    "repeat": 0,
+    "seconds": 0.24777530000028491,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 30000,
+    "variant": "gram_querywise",
+    "repeat": 0,
+    "seconds": 0.8671651999993628,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 30000,
+    "variant": "direct_w",
+    "repeat": 1,
+    "seconds": 0.22066589999940334,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 30000,
+    "variant": "gram_querywise",
+    "repeat": 1,
+    "seconds": 0.8704240000006394,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 30000,
+    "variant": "gram_w",
+    "repeat": 1,
+    "seconds": 0.06725360000018554,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 30000,
+    "variant": "gram_1",
+    "repeat": 1,
+    "seconds": 0.26568679999945743,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 30000,
+    "variant": "direct_1",
+    "repeat": 1,
+    "seconds": 1.2248412000008102,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 30000,
+    "variant": "gram_w",
+    "repeat": 2,
+    "seconds": 0.07735599999978149,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 30000,
+    "variant": "direct_w",
+    "repeat": 2,
+    "seconds": 0.21269409999968047,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 30000,
+    "variant": "gram_1",
+    "repeat": 2,
+    "seconds": 0.25521870000011404,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 30000,
+    "variant": "gram_querywise",
+    "repeat": 2,
+    "seconds": 0.8636314999994283,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 30000,
+    "variant": "direct_1",
+    "repeat": 2,
+    "seconds": 1.2027336999999534,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 60000,
+    "variant": "gram_w",
+    "repeat": 0,
+    "seconds": 0.14083430000027874,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 60000,
+    "variant": "gram_1",
+    "repeat": 0,
+    "seconds": 0.43176540000058594,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 60000,
+    "variant": "direct_1",
+    "repeat": 0,
+    "seconds": 2.4005232999998043,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 60000,
+    "variant": "direct_w",
+    "repeat": 0,
+    "seconds": 0.506939599999896,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 60000,
+    "variant": "gram_querywise",
+    "repeat": 0,
+    "seconds": 1.6878214999996999,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 60000,
+    "variant": "gram_w",
+    "repeat": 1,
+    "seconds": 0.16030210000008083,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 60000,
+    "variant": "direct_w",
+    "repeat": 1,
+    "seconds": 0.4796188999998776,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 60000,
+    "variant": "gram_querywise",
+    "repeat": 1,
+    "seconds": 1.7633799000004728,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 60000,
+    "variant": "gram_1",
+    "repeat": 1,
+    "seconds": 0.4608083999992232,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 60000,
+    "variant": "direct_1",
+    "repeat": 1,
+    "seconds": 2.464071299999887,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 60000,
+    "variant": "gram_1",
+    "repeat": 2,
+    "seconds": 0.45246419999966747,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 60000,
+    "variant": "direct_w",
+    "repeat": 2,
+    "seconds": 0.4380505999997695,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 60000,
+    "variant": "direct_1",
+    "repeat": 2,
+    "seconds": 2.404679700000088,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 60000,
+    "variant": "gram_w",
+    "repeat": 2,
+    "seconds": 0.12636689999999362,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 60000,
+    "variant": "gram_querywise",
+    "repeat": 2,
+    "seconds": 1.6099824000002627,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  }
+]

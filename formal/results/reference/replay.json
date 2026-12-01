@@ -1,0 +1,258 @@
+{
+  "pass": true,
+  "solver": "Z3 4.15.4.0",
+  "engine": "fresh Z3 CLI process per SMT-LIB file",
+  "executable": "D:\\ecnu\\\u8bfe\u7a0b\\\u7cfb\u7edf\u4f18\u5316\\llvm_dataflow_sccp_presentation\\L8\u4f5c\u4e1a_\u56fe\u50cf\u68c0\u7d22\u4f18\u5316\\.formal_deps\\bin\\z3.exe",
+  "version": "Z3 version 4.15.4 - 64 bit",
+  "queries": 62,
+  "outcomes": [
+    {
+      "file": "smt2/distance_scalar.pre.smt2",
+      "result": "sat"
+    },
+    {
+      "file": "smt2/distance_scalar.query.smt2",
+      "result": "unsat"
+    },
+    {
+      "file": "smt2/distance_base.pre.smt2",
+      "result": "sat"
+    },
+    {
+      "file": "smt2/distance_base.query.smt2",
+      "result": "unsat"
+    },
+    {
+      "file": "smt2/distance_induction.pre.smt2",
+      "result": "sat"
+    },
+    {
+      "file": "smt2/distance_induction.query.smt2",
+      "result": "unsat"
+    },
+    {
+      "file": "smt2/pixel_product_bounds.pre.smt2",
+      "result": "sat"
+    },
+    {
+      "file": "smt2/pixel_product_bounds.query.smt2",
+      "result": "unsat"
+    },
+    {
+      "file": "smt2/sum_bound_base.pre.smt2",
+      "result": "sat"
+    },
+    {
+      "file": "smt2/sum_bound_base.query.smt2",
+      "result": "unsat"
+    },
+    {
+      "file": "smt2/sum_bound_induction.pre.smt2",
+      "result": "sat"
+    },
+    {
+      "file": "smt2/sum_bound_induction.query.smt2",
+      "result": "unsat"
+    },
+    {
+      "file": "smt2/gram_intermediate_bounds.pre.smt2",
+      "result": "sat"
+    },
+    {
+      "file": "smt2/gram_intermediate_bounds.query.smt2",
+      "result": "unsat"
+    },
+    {
+      "file": "smt2/binary64_integer_roundtrip.pre.smt2",
+      "result": "sat"
+    },
+    {
+      "file": "smt2/binary64_integer_roundtrip.query.smt2",
+      "result": "unsat"
+    },
+    {
+      "file": "smt2/binary64_pixel_multiply.pre.smt2",
+      "result": "sat"
+    },
+    {
+      "file": "smt2/binary64_pixel_multiply.query.smt2",
+      "result": "unsat"
+    },
+    {
+      "file": "smt2/topk_n1.pre.smt2",
+      "result": "sat"
+    },
+    {
+      "file": "smt2/topk_n1.query.smt2",
+      "result": "unsat"
+    },
+    {
+      "file": "smt2/topk_n2.pre.smt2",
+      "result": "sat"
+    },
+    {
+      "file": "smt2/topk_n2.query.smt2",
+      "result": "unsat"
+    },
+    {
+      "file": "smt2/topk_n3.pre.smt2",
+      "result": "sat"
+    },
+    {
+      "file": "smt2/topk_n3.query.smt2",
+      "result": "unsat"
+    },
+    {
+      "file": "smt2/topk_n4.pre.smt2",
+      "result": "sat"
+    },
+    {
+      "file": "smt2/topk_n4.query.smt2",
+      "result": "unsat"
+    },
+    {
+      "file": "smt2/topk_n5.pre.smt2",
+      "result": "sat"
+    },
+    {
+      "file": "smt2/topk_n5.query.smt2",
+      "result": "unsat"
+    },
+    {
+      "file": "smt2/topk_n6.pre.smt2",
+      "result": "sat"
+    },
+    {
+      "file": "smt2/topk_n6.query.smt2",
+      "result": "unsat"
+    },
+    {
+      "file": "smt2/topk_n7.pre.smt2",
+      "result": "sat"
+    },
+    {
+      "file": "smt2/topk_n7.query.smt2",
+      "result": "unsat"
+    },
+    {
+      "file": "smt2/topk_n8.pre.smt2",
+      "result": "sat"
+    },
+    {
+      "file": "smt2/topk_n8.query.smt2",
+      "result": "unsat"
+    },
+    {
+      "file": "smt2/topk_n12_k10.pre.smt2",
+      "result": "sat"
+    },
+    {
+      "file": "smt2/topk_n12_k10.query.smt2",
+      "result": "unsat"
+    },
+    {
+      "file": "smt2/topk_rank_contract.pre.smt2",
+      "result": "sat"
+    },
+    {
+      "file": "smt2/topk_rank_contract.query.smt2",
+      "result": "unsat"
+    },
+    {
+      "file": "smt2/lex_order_total.pre.smt2",
+      "result": "sat"
+    },
+    {
+      "file": "smt2/lex_order_total.query.smt2",
+      "result": "unsat"
+    },
+    {
+      "file": "smt2/lex_order_transitive.pre.smt2",
+      "result": "sat"
+    },
+    {
+      "file": "smt2/lex_order_transitive.query.smt2",
+      "result": "unsat"
+    },
+    {
+      "file": "smt2/blocks_cover.pre.smt2",
+      "result": "sat"
+    },
+    {
+      "file": "smt2/blocks_cover.query.smt2",
+      "result": "unsat"
+    },
+    {
+      "file": "smt2/blocks_disjoint.pre.smt2",
+      "result": "sat"
+    },
+    {
+      "file": "smt2/blocks_disjoint.query.smt2",
+      "result": "unsat"
+    },
+    {
+      "file": "smt2/blocks_tail.pre.smt2",
+      "result": "sat"
+    },
+    {
+      "file": "smt2/blocks_tail.query.smt2",
+      "result": "unsat"
+    },
+    {
+      "file": "smt2/blocks_ordered_join.pre.smt2",
+      "result": "sat"
+    },
+    {
+      "file": "smt2/blocks_ordered_join.query.smt2",
+      "result": "unsat"
+    },
+    {
+      "file": "smt2/blocks_empty.pre.smt2",
+      "result": "sat"
+    },
+    {
+      "file": "smt2/blocks_empty.query.smt2",
+      "result": "unsat"
+    },
+    {
+      "file": "smt2/mutant_missing_factor_two.pre.smt2",
+      "result": "sat"
+    },
+    {
+      "file": "smt2/mutant_missing_factor_two.query.smt2",
+      "result": "sat"
+    },
+    {
+      "file": "smt2/mutant_reverse_tie.pre.smt2",
+      "result": "sat"
+    },
+    {
+      "file": "smt2/mutant_reverse_tie.query.smt2",
+      "result": "sat"
+    },
+    {
+      "file": "smt2/mutant_drop_tail.pre.smt2",
+      "result": "sat"
+    },
+    {
+      "file": "smt2/mutant_drop_tail.query.smt2",
+      "result": "sat"
+    },
+    {
+      "file": "smt2/mutant_completion_order.pre.smt2",
+      "result": "sat"
+    },
+    {
+      "file": "smt2/mutant_completion_order.query.smt2",
+      "result": "sat"
+    },
+    {
+      "file": "smt2/mutant_float32.pre.smt2",
+      "result": "sat"
+    },
+    {
+      "file": "smt2/mutant_float32.query.smt2",
+      "result": "sat"
+    }
+  ]
+}

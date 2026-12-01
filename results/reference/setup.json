@@ -1,0 +1,38 @@
+[
+  {
+    "n": 10000,
+    "method": "direct",
+    "seconds": 0.015273800000613846,
+    "index_array_bytes": 62720000
+  },
+  {
+    "n": 10000,
+    "method": "gram",
+    "seconds": 0.018131100000573497,
+    "index_array_bytes": 62800000
+  },
+  {
+    "n": 30000,
+    "method": "direct",
+    "seconds": 0.04214049999973213,
+    "index_array_bytes": 188160000
+  },
+  {
+    "n": 30000,
+    "method": "gram",
+    "seconds": 0.06284289999985049,
+    "index_array_bytes": 188400000
+  },
+  {
+    "n": 60000,
+    "method": "direct",
+    "seconds": 0.059891800000514195,
+    "index_array_bytes": 376320000
+  },
+  {
+    "n": 60000,
+    "method": "gram",
+    "seconds": 0.10683130000052188,
+    "index_array_bytes": 376800000
+  }
+]

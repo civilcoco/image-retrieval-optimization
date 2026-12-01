@@ -1,0 +1,107 @@
+[
+  {
+    "n": 1000,
+    "variant": "gram_querywise",
+    "repeat": 0,
+    "seconds": 0.004058200000145007,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 1000,
+    "variant": "direct_1",
+    "repeat": 0,
+    "seconds": 0.005565999999816995,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 1000,
+    "variant": "direct_w",
+    "repeat": 0,
+    "seconds": 0.006268099999942933,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 1000,
+    "variant": "gram_1",
+    "repeat": 0,
+    "seconds": 0.0024000999983400106,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 1000,
+    "variant": "gram_w",
+    "repeat": 0,
+    "seconds": 0.0032400000000052387,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 1000,
+    "variant": "gram_querywise",
+    "repeat": 1,
+    "seconds": 0.004610199999660836,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 1000,
+    "variant": "gram_w",
+    "repeat": 1,
+    "seconds": 0.002919500000643893,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 1000,
+    "variant": "direct_w",
+    "repeat": 1,
+    "seconds": 0.0060313000012683915,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 1000,
+    "variant": "gram_1",
+    "repeat": 1,
+    "seconds": 0.0023767999991832767,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 1000,
+    "variant": "direct_1",
+    "repeat": 1,
+    "seconds": 0.00628570000117179,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 1000,
+    "variant": "direct_w",
+    "repeat": 2,
+    "seconds": 0.007030499999018502,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 1000,
+    "variant": "gram_1",
+    "repeat": 2,
+    "seconds": 0.002544199998737895,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 1000,
+    "variant": "direct_1",
+    "repeat": 2,
+    "seconds": 0.005839999999807333,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 1000,
+    "variant": "gram_querywise",
+    "repeat": 2,
+    "seconds": 0.004633600001398008,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  },
+  {
+    "n": 1000,
+    "variant": "gram_w",
+    "repeat": 2,
+    "seconds": 0.0027477999992697733,
+    "scope": "in-memory uint8 to float64 + index norms + full search; disk/download excluded"
+  }
+]

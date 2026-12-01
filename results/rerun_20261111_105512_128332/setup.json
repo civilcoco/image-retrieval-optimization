@@ -1,0 +1,14 @@
+[
+  {
+    "n": 1000,
+    "method": "direct",
+    "seconds": 0.0014329000005091075,
+    "index_array_bytes": 6272000
+  },
+  {
+    "n": 1000,
+    "method": "gram",
+    "seconds": 0.001988599999094731,
+    "index_array_bytes": 6280000
+  }
+]
