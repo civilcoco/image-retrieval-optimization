@@ -1,7 +1,7 @@
 {
   "pass": true,
   "pdf_pages": 10,
-  "pdf_text_characters": 10166,
+  "pdf_text_characters": 11139,
   "core_sources_match_experiment": true,
   "formal_theorems_unsat": 26,
   "formal_negative_controls_sat": 5,
